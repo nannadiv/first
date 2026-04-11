@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --brand-blue-900: #0e4a8e;
+  --brand-blue-700: #1175d4;
+  --brand-blue-500: #1091ea;
+  --brand-yellow-500: #ffcb05;
+  --brand-blue-50: #eff6ff;
+  --frame-gray: #f8fafc;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  font-family: 'Segoe UI', Roboto, 'Noto Sans', Arial, sans-serif;
+  background: #ffffff;
+  color: #0f172a;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* Irembo-style elements */
+.btn-brand {
+  background-color: var(--brand-blue-700);
+  color: white;
+}
+
+.btn-brand:hover {
+  background-color: var(--brand-blue-900);
+}
+
+.header-brand {
+  background: linear-gradient(to right, var(--brand-blue-900), var(--brand-blue-700));
+  color: white;
+}
+
+.card-brand {
+  border: 1px solid #dbeafe;
+  background: white;
+  border-radius: 1rem;
+}
+
+.tab-active {
+  background: white;
+  color: #0f172a;
+  font-weight: 700;
+}
+
+.tab-inactive {
+  background: #f1f5f9;
+  color: #64748b;
+}
